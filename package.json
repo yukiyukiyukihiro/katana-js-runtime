@@ -7,6 +7,6 @@
     "macos-proof": "python3 -B node_modules/katana-render-validation/scripts/macos_proof/collect_all.py --repo yukiyukiyukihiro/katana-js-runtime"
   },
   "dependencies": {
-    "katana-render-validation": "github:yukiyukiyukihiro/katana-render-validation#7dd20ab416a14d44646bb2983862e491064454da"
+    "katana-render-validation": "github:yukiyukiyukihiro/katana-render-validation#fa49e0d3fc293223ff687677c1f2e6d9670ba4c1"
   }
 }

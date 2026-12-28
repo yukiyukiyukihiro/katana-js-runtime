@@ -5,6 +5,7 @@ extern crate temporal_capi;
 pub mod private_v8;
 
 mod script_execution;
+mod static_source;
 mod v8_script;
 
 use std::sync::OnceLock;
